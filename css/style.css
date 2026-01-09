@@ -1,0 +1,22 @@
+h3{
+    color: orange;
+    background-color: aqua;
+    font-size: 50px;
+}
+p{
+    background-color: black;
+    color: yellow;
+    font-size: 20px;
+}
+thead,tfoot{
+    color:red;
+    background-color: aqua;
+}
+tbody{
+    color: white;
+    background-color: black;
+}
+caption{
+    color:red;
+    background-color: blueviolet;
+}
