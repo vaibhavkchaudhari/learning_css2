@@ -3,11 +3,11 @@ h3{
     background-color: aqua;
     font-size: 50px;
 }
-p{
+/* p{
     background-color: black;
     color: yellow;
     font-size: 20px;
-}
+} */
 thead,tfoot{
     color:red;
     background-color: aqua;
@@ -19,4 +19,113 @@ tbody{
 caption{
     color:red;
     background-color: blueviolet;
+}
+.t_transform_uppercase{
+    text-transform: uppercase;
+}
+.t_transform_lowercase{
+    text-transform: lowercase;
+}
+.t_transform_capitalize{
+    text-transform: capitalize;
+}
+.t_transform_lowercase{
+    text-transform: lowercase;
+}
+.t_align_right{
+    text-align: right;
+}
+.t_align_center{
+    text-align: center;
+}
+.t_decor_over{
+    text-decoration: overline;
+}
+.t_decor_line{
+    text-decoration:line-through;
+}
+.t_decor_under{
+    text-decoration: underline;
+}.all_decor{
+    text-decoration: overline line-through underline;
+}
+.t_indent{
+    text-indent: 160px;
+}
+.t_line_height{
+    line-height: 30px;
+}
+.t_letter_spacing{
+    letter-spacing: 20px;
+}
+.t_word_spacing{
+    word-spacing: 20px;
+}
+.t_shadow{
+    color:blueviolet;
+    text-shadow: 10px 3px 5px red;
+    text-size: 70px;
+    text-align: center;
+}
+.t_shadow2{
+    color:red;
+    text-shadow: 3px 5px 7px red;
+    font-size: 80px;
+    text-align: center;
+}
+.t_shadow3{
+    color:red;
+    text-shadow: 0px 7px 7px red;
+    font-size: 80px;
+    text-align: center;
+}
+
+.img_b_shadow{
+    width: 400px;
+    box-shadow: 5px 6px 7px #dcae73;
+}
+.img_b_shadow2{
+    width: 300px;
+    box-shadow: 6px 7px 8px rgb(186, 157, 13);
+}
+.img_b_shadow3{
+    width: 500px;
+    box-shadow: 6px 7px 8px #350D52;
+}
+.img_d_shadow{
+    width: 500px;
+    filter: drop-shadow(5px 5px 6px rgb(167, 10, 10));
+}
+.f_family1{
+    font-family: monospace;
+}
+.f_family2{
+    font-family: cursive;
+}
+.f_family3{
+    font-family: sans-serif;
+}
+.f_family4{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.f_family5{
+    font-family: fantasy;
+}
+.f_weight{
+    font-weight: 800;
+    font-style: italic;
+}
+.f_font{
+    font: italic bold 30px verdana;
+}
+#heading1{
+    color: red;
+    font-size: 20px;
+}
+.heading1{
+    color: blue;
+    font-size: 70px;
+}
+.t_transform{
+    text-transform: uppercase;
 }
