@@ -1,0 +1,44 @@
+/* div{
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    background-color: red;
+    position: relative;
+    animation: movingbox;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-delay: 1s;
+    animation-direction: alternate;
+}
+@keyframes movingbox{
+    0%{background-color: red;left: 0px; top: 0px}
+     25%{background-color: yellow;left: 300px; top: 0px}
+      50%{background-color: blueviolet;left: 300px; top: 300px}
+       75%{background-color: aqua;left: 0px; top: 300px}
+        100%{background-color: red;left: 0px; top: 0px}
+} */
+ div{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    /* background-color: red; */
+    position: relative;
+    border: 2px solid black;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    animation: movingbox;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-delay: 1s;
+    /* animation-direction: alternate; */
+ }
+ @keyframes movingbox{
+    0%{background-image: url("/images/tiger2.jpg");left: 0px; top: 0px}
+     25%{background-image: url("/images/butterfly1.jpg");left: 300px; top: 0px}
+      50%{background-image: url("/images/image4.jpg");left: 300px; top: 300px}
+       75%{background-image: url("/images/crown1.jpg");left: 0px; top: 300px}
+        100%{background-image: url("/images/ganesha.jpg");left: 0px; top: 0px}
+} 

@@ -1,0 +1,26 @@
+ul{
+    width: 200px;
+    padding: 10px;
+    list-style-type: none;
+    font-weight: 900;
+}
+li{
+    padding: 10px;
+    border: 3px solid gray;
+    margin-bottom: 6px;
+    border-radius: 10px;
+}
+li:nth-child(odd){
+    background-color: aqua;
+}li:nth-child(even){
+    background-color: rebeccapurple;
+}
+li:first-child{
+    background-color: blue;
+}
+li:last-child{
+    background-color: brown;
+}
+li:nth-child(5){
+    background-color: black;
+}

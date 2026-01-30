@@ -1,0 +1,48 @@
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 30px;
+    padding-top: 50px;
+
+}
+.box{
+    background-color: brown;
+    border-radius: 10px;
+    height: 150px;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    margin: 10px;
+    margin-left: 10px;
+    transition: transform 2s ease-in 500ms;
+}
+.box1:hover{
+    transform: translate(125px,125px);
+}
+.box2:hover{
+    transform: translatex(-80px);
+}
+.box3:hover{
+    transform: translateY(-80px);
+}
+.box4:hover{
+    transform: rotate(180deg);
+}
+.box5:hover{
+    transform: skewx(50deg);
+}
+.box6:hover{
+    transform: skew(10deg,30deg);
+}
+.box7:hover{
+    transform: skewY(20deg,30deg);
+}
+.box8:hover{
+    transform: scale(30);
+}
+.box9:hover{
+    transform: rotate(90deg) scale(1.4) translateY(80px);
+}

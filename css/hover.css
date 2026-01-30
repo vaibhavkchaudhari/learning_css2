@@ -1,0 +1,43 @@
+h1{
+    color: red;
+}
+h1:hover{
+    color: yellow;
+}
+.para_bg{
+    border: 2px solid red;
+    padding: 15px;
+}
+.para_bg:hover{
+    margin: 40px;
+    padding: 50px;
+    background: linear-gradient(red,black);
+    color: white;
+
+}
+h2:active{
+    color: red;
+    font-size: 50px;
+    cursor: pointer;
+}
+.a:visited {
+    color: red;
+}
+input:focus{
+    background-color: black;
+    color: white;
+    border: 8px solid yellowgreen;
+}
+p::first-letter{
+    color: red;
+    font-size: 50px;
+}
+p::first-line{
+    color: green;
+    
+}
+::selection{
+    color:red;
+    background-color: black;
+
+}

@@ -129,3 +129,208 @@ caption{
 .t_transform{
     text-transform: uppercase;
 }
+.b_img1{
+    width: 400px;
+    border: 8px solid orangered;
+}
+.b_img2{
+    width: 400px;
+    border: 8px dashed orangered;
+}
+.b_img3{
+    width: 400px;
+    border: 8px dotted orangered;
+}
+.b_img4{
+    width: 400px;
+    border: 8px double orangered;
+}
+.b_img5{
+    width: 400px;
+    border: 8px inset orangered;
+}
+.b_img6{
+    width: 400px;
+    border: 8px outset orangered;
+}
+.b_img7{
+    width: 400px;
+    border: 8px groove orangered;
+}
+.b_img8{
+   width: 400px;
+   border: 8px solid;
+   border-top-color: blueviolet ;
+   border-right-color: green;
+   border-bottom-color: red;
+   border-left-color: blue ;
+}
+.b_img9{
+    width:400px;
+    border: 9px double red;
+    border-radius: 20px;
+    
+}
+.b_img10{
+
+     width:400px;
+    border: 9px double red;
+    /*border-top-left-radius: 50px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 60px;
+    border-bottom-right-radius: 40px; */
+    /* border-radius: 50px 70px 50px 70px;
+    border-top-color: blueviolet ;
+   border-right-color: green;
+   border-bottom-color: red;
+   border-left-color: blue ; */
+   border-color: blueviolet green red blue;
+}
+.simple{
+    border: 5px solid red;
+}
+.box_model1{
+    border: 5px solid red;
+    padding: 40px;
+    margin: 50px;
+}
+.box_model2{
+     border: 5px solid red;
+   /* padding-top: 30px;
+    padding-right: 160px;
+    padding-bottom: 60px;
+    padding-left: 70px; */
+
+    /* top-bottom left-right-bottom */
+    /* padding :10px 60px; */
+    padding: 30px 40px 30px 40px;
+    /* top->right>bottom>left */
+
+    margin-top: 30px;
+    margin-right: 50px;
+    margin-bottom: 80px;
+    margin-left: 70px;
+}
+.box{
+    width: 200px;
+    height: 100px;
+    background-color: gainsboro;
+    border: 4px solid red;
+    margin-bottom: 10px;
+}
+.box1{
+    position : static;
+}
+.box2{
+    position : relative;
+    top : 30px;
+    left : 150px
+}
+.box3{
+    position : absolute;
+    top : 30px;
+    left : 150px
+}
+.box4{
+    position : fixed;
+    top : 100px;
+    left : 10px
+}
+.box5{
+    position : stick;
+    top : 10px;
+    right: 150px;
+}
+.rel{
+    position: relative;
+    height:400px;
+    width:400px;
+    background-color: red;
+    left:100px;
+}
+#tv{
+    position: absolute;
+    height: 100px;
+    width: 150px;
+    background-color: blueviolet;
+    left: 125px;
+}
+#sofa{
+    position: absolute;
+    height: 100px;
+    width: 250px;
+    background-color: black;
+    left: 80px;
+    top: 120px;
+}
+#fridge{
+    position: absolute;
+    height: 200px;
+    width: 50px;
+    background-color: blue;
+    right: 50px;
+    top: 120px;
+}
+/* body{
+    background-image: url("./images/tree-5019381_1280.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}  */
+.linear{
+    height: 400px;
+    background: linear-gradient(red,green,yellow,blueviolet);
+}
+h1{
+    background-color: white;
+    text-align:center;
+}
+.radial{
+    height: 600px;
+    background: radial-gradient(circle at left top,black,blue,red) ;
+}
+.conic{
+    height: 500px;
+    background: conic-gradient(from 90deg,red,yellow,green,blue,red);
+}
+.flex-item{
+    width: 200px;
+    height: 150px;
+    margin: 10px;
+    margin-top: 10px;
+    background-color: chocolate;
+    color: white;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-item: center;
+}
+.flex-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex-flow: row wrap;
+    life-style: none;
+    justify-content: space-evenly;
+
+
+}
+img{
+    width: 200px;
+    height: 150px;
+    margin: 10px;
+    margin-top: 10px;
+    background-color: chocolate;
+    color: white;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-item: center;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex-flow: row wrap;
+    life-style: none;
+    justify-content: space-evenly;
+}

@@ -1,0 +1,42 @@
+body{
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.swing{
+    animation: swing 1.5s ease-in-out infinite alternate;
+    transform-origin: top center;
+    position: relative;
+    margin-top: 150px;
+}
+.swing img{
+    width: 200px;
+    height: 300px; 
+    border: 14px groove gold;
+    box-shadow: 8px 8px 8px gray;
+    display: block;
+}
+.swing::before{
+    content: " ";
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50deg);
+    width: 6px;
+    height: 50px;
+    background: gray;
+}
+.swing::after{
+    content: "\2B24";
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 10px;
+    border-radius: 50%;
+}
+@keyframes swing{
+    0%{transform: rotate(-3deg);}
+    100%{transform: rotate(-3deg);}
+}

@@ -1,0 +1,41 @@
+@media only screen and (min-width:320px) and (max-width767px) {
+   body {
+    background: blueviolet;
+   }
+   p{
+    display: none;
+   }
+   h1{
+    font-size: 10px;
+    color: wheat;
+    text-shadow: 3px 4px 5px red;
+   }
+}
+
+@media(min-width: 768px) {
+    body {
+        background-color: green;
+    }
+    h2{
+        color: aqua;
+        font-size: 40px;
+    }
+}
+
+@media(min-width: 1024px) {
+     body {
+        background-color: yellow;
+    }
+    h3{
+        color:brown
+    }
+}
+
+@media(min-width: 20px) and (max-width: 950px) {
+    body {
+        background-color: purple;
+    }
+    h1,h3{
+        color: white
+    }
+}
